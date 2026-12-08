@@ -228,6 +228,7 @@
     <link href="assets/css/color.css" rel="stylesheet">
     <link href="assets/css/style.css" rel="stylesheet">
     <link href="assets/css/responsive.css" rel="stylesheet">
+    <link href="assets/css/sam-gallery.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <style>
@@ -1714,6 +1715,61 @@
         </section>
         <!-- thank-you-section end -->
 
+        <!-- story-section: Câu chuyện Quốc Bảo -->
+        <section class="sn-section sn-story" id="story">
+            <div class="auto-container">
+                <div class="sec-title centred">
+                    <p>Câu Chuyện Quốc Bảo</p>
+                    <h2>Sâm Ngọc Linh - Báu Vật Của Núi Rừng Việt Nam</h2>
+                </div>
+                <p class="sn-lead">Từ bài thuốc "giấu" của đồng bào Xơ Đăng đến loài sâm được giới khoa học đánh giá là tốt nhất thế giới - Sâm Ngọc Linh đã trở thành niềm tự hào và là quốc bảo được Nhà nước chung tay bảo tồn, phát triển.</p>
+
+                <div class="sn-grid-2">
+                    <div class="sn-stack">
+                        <div class="sn-card">
+                            <div class="sn-card-head">
+                                <span class="sn-tag"><i class="fas fa-book-open"></i>Lịch sử phát hiện</span>
+                                <span class="sn-zoom-btn" title="Phóng to" onclick="openModal('assets/images/sam-ngoc-linh/lich-su-quoc-bao.jpg')"><i class="fas fa-expand-alt"></i></span>
+                            </div>
+                            <img src="assets/images/sam-ngoc-linh/lich-su-quoc-bao.jpg" loading="lazy"
+                                alt="Sâm Ngọc Linh Quốc Bảo Việt Nam - Lịch sử phát hiện và nghiên cứu"
+                                onclick="openModal(this.src)">
+                        </div>
+                        <div class="sn-note">
+                            <h4>Đỉnh Ngọc Linh – Nóc nhà Tây Nguyên</h4>
+                            <ul>
+                                <li>Sinh trưởng tự nhiên dưới tán rừng già ở độ cao 1.800m – 2.598m tại Kon Tum.</li>
+                                <li>Loài đặc hữu của Việt Nam, mang tên khoa học <em>Panax vietnamensis</em>.</li>
+                                <li>Khí hậu &amp; thổ nhưỡng "Khác biệt – Đặc biệt – Duy nhất" tạo nên dược tính hiếm có.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sn-stack">
+                        <div class="sn-card">
+                            <div class="sn-card-head">
+                                <span class="sn-tag red"><i class="fas fa-landmark"></i>Được Nhà nước quan tâm</span>
+                                <span class="sn-zoom-btn" title="Phóng to" onclick="openModal('assets/images/sam-ngoc-linh/thu-tuong-khao-sat.jpg')"><i class="fas fa-expand-alt"></i></span>
+                            </div>
+                            <img src="assets/images/sam-ngoc-linh/thu-tuong-khao-sat.jpg" loading="lazy"
+                                alt="Thủ tướng khảo sát vùng trồng Sâm Ngọc Linh tại Tu Mơ Rông"
+                                onclick="openModal(this.src)">
+                        </div>
+                        <div class="sn-card">
+                            <div class="sn-card-head">
+                                <span class="sn-tag gold"><i class="fas fa-crown"></i>Vì sao là Quốc Bảo?</span>
+                                <span class="sn-zoom-btn" title="Phóng to" onclick="openModal('assets/images/sam-ngoc-linh/tai-sao-quoc-bao.jpg')"><i class="fas fa-expand-alt"></i></span>
+                            </div>
+                            <img src="assets/images/sam-ngoc-linh/tai-sao-quoc-bao.jpg" loading="lazy"
+                                alt="Tại sao Sâm Ngọc Linh được coi là quốc bảo của Việt Nam"
+                                onclick="openModal(this.src)">
+                        </div>
+                    </div>
+                </div>
+                <p class="sn-hint"><i class="fas fa-search-plus" style="margin-right: 5px;"></i>Nhấn vào ảnh để phóng to và đọc chi tiết</p>
+            </div>
+        </section>
+        <!-- story-section end -->
+
         <!-- trust-certifications-section -->
         <section class="trust-section" id="certifications"
             style="padding: 70px 0; background-color: #f8faf6; border-top: 1px solid #e2ebe0; border-bottom: 1px solid #e2ebe0;">
@@ -1834,15 +1890,20 @@
                         <h2 style="font-size: 28px; font-weight: 700; color: #ffffff; margin-bottom: 8px; text-shadow: 0 2px 8px rgba(0,0,0,0.2);">Tinh Hoa Quốc Bảo</h2>
                         <p style="color: rgba(255, 255, 255, 0.7); font-size: 15px; margin-bottom: 35px; font-style: italic;">Nâng Tầm Sức Khỏe Việt</p>
                         
-                        <!-- Standee Image with glow -->
-                        <div style="display: inline-block; position: relative;">
-                            <div style="position: absolute; inset: -4px; background: linear-gradient(135deg, #ffd700, #4CAF50, #ffd700); border-radius: 20px; filter: blur(2px); opacity: 0.6;"></div>
-                            <img src="assets/images/standee-dai-viet.jpg"
-                                alt="Standee Thương Hiệu Đại Việt - Tinh Hoa Quốc Bảo Nâng Tầm Sức Khỏe Việt"
-                                style="position: relative; max-width: 420px; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 20px 60px rgba(0,0,0,0.4); cursor: pointer; transition: transform 0.4s ease, box-shadow 0.4s ease; display: block;"
-                                onmouseover="this.style.transform='scale(1.03)'; this.style.boxShadow='0 25px 70px rgba(0,0,0,0.5)'"
-                                onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 20px 60px rgba(0,0,0,0.4)'"
-                                onclick="openModal(this.src)">
+                        <!-- Standee + Poster with glow -->
+                        <div class="sn-brand-pair">
+                            <div class="sn-brand-item">
+                                <div class="sn-glow"></div>
+                                <img src="assets/images/standee-dai-viet.jpg"
+                                    alt="Standee Thương Hiệu Đại Việt - Tinh Hoa Quốc Bảo Nâng Tầm Sức Khỏe Việt"
+                                    onclick="openModal(this.src)">
+                            </div>
+                            <div class="sn-brand-item">
+                                <div class="sn-glow"></div>
+                                <img src="assets/images/sam-ngoc-linh/poster-tinh-hoa-quoc-bao.jpg" loading="lazy"
+                                    alt="Poster Sâm Ngọc Linh Ngâm Mật Ong Đại Việt - Công dụng nổi bật"
+                                    onclick="openModal(this.src)">
+                            </div>
                         </div>
                         
                         <!-- Bottom decorative line -->
@@ -2228,6 +2289,101 @@
             </div>
         </section>
         <!-- benefits-section end -->
+
+        <!-- science-section: Giá trị dược liệu -->
+        <section class="sn-section sn-science" id="science">
+            <div class="auto-container">
+                <div class="sec-title centred">
+                    <p>Giá Trị Dược Liệu</p>
+                    <h2>Bằng Chứng Khoa Học Về Sâm Ngọc Linh</h2>
+                </div>
+                <p class="sn-lead">Hàm lượng saponin vượt trội cùng hàng chục hoạt chất quý giúp Sâm Ngọc Linh được các nhà khoa học trong và ngoài nước đánh giá là một trong những loài sâm tốt nhất thế giới.</p>
+
+                <div class="sn-grid-2">
+                    <div class="sn-card">
+                        <div class="sn-card-head">
+                            <span class="sn-tag"><i class="fas fa-star"></i>Những điều kỳ diệu</span>
+                            <span class="sn-zoom-btn" title="Phóng to" onclick="openModal('assets/images/sam-ngoc-linh/dieu-ky-dieu-sam-ngoc-linh.jpg')"><i class="fas fa-expand-alt"></i></span>
+                        </div>
+                        <img src="assets/images/sam-ngoc-linh/dieu-ky-dieu-sam-ngoc-linh.jpg" loading="lazy"
+                            alt="Những điều kỳ diệu của cây Sâm Ngọc Linh"
+                            onclick="openModal(this.src)">
+                    </div>
+                    <div class="sn-card">
+                        <div class="sn-card-head">
+                            <span class="sn-tag"><i class="fas fa-heartbeat"></i>Tác dụng nổi bật</span>
+                            <span class="sn-zoom-btn" title="Phóng to" onclick="openModal('assets/images/sam-ngoc-linh/tac-dung-sam-ngoc-linh.jpg')"><i class="fas fa-expand-alt"></i></span>
+                        </div>
+                        <img src="assets/images/sam-ngoc-linh/tac-dung-sam-ngoc-linh.jpg" loading="lazy"
+                            alt="Tác dụng của Sâm Ngọc Linh"
+                            onclick="openModal(this.src)">
+                    </div>
+                </div>
+
+                <div class="sn-stats">
+                    <div class="sn-stat"><strong>52+</strong><span>Loại saponin, 26 loại chỉ có ở Sâm Ngọc Linh</span></div>
+                    <div class="sn-stat"><strong>10,8%</strong><span>Hàm lượng saponin - cao nhất các loại sâm</span></div>
+                    <div class="sn-stat"><strong>MR2</strong><span>Majonoside-R2 - hoạt chất đặc trưng duy nhất</span></div>
+                    <div class="sn-stat"><strong>1.800m</strong><span>Độ cao sinh trưởng trên núi Ngọc Linh</span></div>
+                </div>
+
+                <div class="sn-grid-2">
+                    <div class="sn-card">
+                        <div class="sn-card-head">
+                            <span class="sn-tag gold"><i class="fas fa-flask"></i>Giá trị dược liệu Saponin</span>
+                            <span class="sn-zoom-btn" title="Phóng to" onclick="openModal('assets/images/sam-ngoc-linh/gia-tri-duoc-lieu-saponin.jpg')"><i class="fas fa-expand-alt"></i></span>
+                        </div>
+                        <img src="assets/images/sam-ngoc-linh/gia-tri-duoc-lieu-saponin.jpg" loading="lazy"
+                            alt="Giá trị dược liệu Sâm Ngọc Linh - Công dụng các loại Saponin"
+                            onclick="openModal(this.src)">
+                    </div>
+                    <div class="sn-stack">
+                        <div class="sn-card">
+                            <div class="sn-card-head">
+                                <span class="sn-tag red"><i class="fas fa-chart-bar"></i>So sánh hàm lượng Saponin</span>
+                                <span class="sn-zoom-btn" title="Phóng to" onclick="openModal('assets/images/sam-ngoc-linh/bieu-do-saponin.jpg')"><i class="fas fa-expand-alt"></i></span>
+                            </div>
+                            <img src="assets/images/sam-ngoc-linh/bieu-do-saponin.jpg" loading="lazy"
+                                alt="Biểu đồ so sánh hàm lượng Saponin giữa Sâm Ngọc Linh và các loại sâm khác"
+                                onclick="openModal(this.src)">
+                        </div>
+                        <div class="sn-note">
+                            <h4>Vì sao Sâm Ngọc Linh vượt trội?</h4>
+                            <ul>
+                                <li>Hàm lượng saponin cao gấp 2–3 lần Sâm Hàn Quốc, Sâm Mỹ, Sâm Trung Quốc.</li>
+                                <li>Saponin MR2 chiếm tỷ trọng lớn, hỗ trợ tăng đề kháng và phục hồi tế bào.</li>
+                                <li>Giàu acid amin, acid béo, nguyên tố vi lượng và tinh dầu quý.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sn-grid-2 sn-grid-narrow">
+                    <div class="sn-card">
+                        <div class="sn-card-head">
+                            <span class="sn-tag"><i class="fas fa-leaf"></i>Tổng quan Sâm Ngọc Linh</span>
+                            <span class="sn-zoom-btn" title="Phóng to" onclick="openModal('assets/images/sam-ngoc-linh/catalog-dieu-ky-dieu.jpg')"><i class="fas fa-expand-alt"></i></span>
+                        </div>
+                        <img src="assets/images/sam-ngoc-linh/catalog-dieu-ky-dieu.jpg" loading="lazy"
+                            alt="Catalog - Những điều kỳ diệu của Sâm Ngọc Linh và biểu đồ hàm lượng Saponin"
+                            onclick="openModal(this.src)">
+                    </div>
+                    <div class="sn-card">
+                        <div class="sn-card-head">
+                            <span class="sn-tag"><i class="fas fa-seedling"></i>Sâm Ngọc Linh củ tươi</span>
+                            <span class="sn-zoom-btn" title="Phóng to" onclick="openModal('assets/images/sam-ngoc-linh/catalog-sam-cu-tuoi.jpg')"><i class="fas fa-expand-alt"></i></span>
+                        </div>
+                        <img src="assets/images/sam-ngoc-linh/catalog-sam-cu-tuoi.jpg" loading="lazy"
+                            alt="Catalog - Sâm Ngọc Linh củ tươi: Công dụng, thành phần và cách dùng"
+                            onclick="openModal(this.src)">
+                    </div>
+                </div>
+
+                <p class="sn-hint"><i class="fas fa-search-plus" style="margin-right: 5px;"></i>Nhấn vào ảnh để phóng to và đọc chi tiết</p>
+                <div class="sn-cta"><a href="#order" class="order-now-btn">ĐẶT HÀNG NGAY - ƯU ĐÃI CÓ HẠN</a></div>
+            </div>
+        </section>
+        <!-- science-section end -->
         <section id="order" class="quick-order-section" style="padding-top: 130px;">
             <div class="quick-order-container">
                 <div class="quick-order-wrapper">

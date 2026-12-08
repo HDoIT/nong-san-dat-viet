@@ -1,0 +1,339 @@
+/* ==========================================================
+   Sâm Ngọc Linh - Infographic Gallery (Câu chuyện Quốc Bảo & Khoa học)
+   ========================================================== */
+
+.sn-section {
+    padding: 85px 0;
+    position: relative;
+}
+
+.sn-story {
+    background: linear-gradient(180deg, #fffdf6 0%, #f6f1e1 100%);
+}
+
+.sn-science {
+    background: #f8faf6;
+    border-top: 1px solid #e2ebe0;
+}
+
+.sn-section .sec-title {
+    margin-bottom: 15px;
+}
+
+.sn-lead {
+    max-width: 760px;
+    margin: 0 auto 42px;
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #555;
+}
+
+/* Grid layouts */
+.sn-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px;
+    align-items: stretch;
+}
+
+.sn-grid-2 + .sn-grid-2,
+.sn-stats + .sn-grid-2 {
+    margin-top: 26px;
+}
+
+.sn-grid-narrow {
+    max-width: 980px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sn-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    min-width: 0;
+}
+
+/* Image card */
+.sn-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border: 1px solid #e6eadf;
+    border-radius: 18px;
+    padding: 12px;
+    box-shadow: 0 12px 36px rgba(44, 84, 29, 0.09);
+    overflow: hidden;
+    min-width: 0;
+    transition: box-shadow 0.35s ease, transform 0.35s ease;
+}
+
+.sn-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 48px rgba(44, 84, 29, 0.16);
+}
+
+.sn-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 2px 4px 10px;
+}
+
+.sn-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #2c541d;
+    color: #fff;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 5px 13px;
+    border-radius: 20px;
+}
+
+.sn-tag.gold {
+    background: linear-gradient(135deg, #b8860b, #d4a017);
+}
+
+.sn-tag.red {
+    background: #c62828;
+}
+
+.sn-zoom-btn {
+    color: #7a8b74;
+    font-size: 13px;
+    padding: 4px 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: color 0.2s ease, background 0.2s ease;
+}
+
+.sn-card:hover .sn-zoom-btn {
+    color: #2c541d;
+    background: #eef4ec;
+}
+
+.sn-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    cursor: zoom-in;
+    margin: auto 0;
+}
+
+/* Stats strip */
+.sn-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 28px;
+}
+
+.sn-stat {
+    background: #fff;
+    border-radius: 14px;
+    border-top: 4px solid #2c541d;
+    padding: 22px 14px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+.sn-stat strong {
+    display: block;
+    font-size: 30px;
+    line-height: 1.15;
+    font-weight: 800;
+    color: #c62828;
+    margin-bottom: 6px;
+}
+
+.sn-stat span {
+    font-size: 13.5px;
+    color: #444;
+    line-height: 1.5;
+}
+
+/* Text highlight card */
+.sn-note {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(160deg, #1a3a12 0%, #2c541d 60%, #1d4a15 100%);
+    color: #fff;
+    border-radius: 18px;
+    padding: 26px 24px;
+    box-shadow: 0 12px 36px rgba(26, 58, 18, 0.20);
+}
+
+.sn-note h4 {
+    color: #ffd700;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.sn-note ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sn-note li {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 10px;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.sn-note li:last-child {
+    margin-bottom: 0;
+}
+
+.sn-note li::before {
+    content: "\f06c";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    top: 1px;
+    color: #8bc34a;
+}
+
+.sn-hint {
+    text-align: center;
+    margin-top: 26px;
+    font-size: 13px;
+    color: #777;
+    font-style: italic;
+}
+
+.sn-cta {
+    text-align: center;
+    margin-top: 28px;
+}
+
+/* Brand showcase: standee + poster side by side */
+.sn-brand-pair {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 34px;
+    flex-wrap: wrap;
+}
+
+.sn-brand-item {
+    position: relative;
+    flex: 0 1 380px;
+    max-width: 380px;
+}
+
+.sn-brand-item .sn-glow {
+    position: absolute;
+    inset: -4px;
+    background: linear-gradient(135deg, #ffd700, #4CAF50, #ffd700);
+    border-radius: 20px;
+    filter: blur(2px);
+    opacity: 0.6;
+}
+
+.sn-brand-item img {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+    cursor: zoom-in;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.sn-brand-item img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.5);
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .sn-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .sn-section {
+        padding: 55px 0;
+    }
+
+    .sn-lead {
+        margin-bottom: 28px;
+        font-size: 14px;
+    }
+
+    .sn-grid-2 {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .sn-stack {
+        gap: 18px;
+    }
+
+    .sn-grid-2 + .sn-grid-2,
+    .sn-stats + .sn-grid-2 {
+        margin-top: 18px;
+    }
+
+    .sn-stats {
+        gap: 12px;
+        margin-top: 20px;
+    }
+
+    .sn-stat {
+        padding: 16px 10px;
+    }
+
+    .sn-stat strong {
+        font-size: 24px;
+    }
+
+    .sn-stat span {
+        font-size: 12.5px;
+    }
+
+    .sn-card {
+        padding: 10px;
+        border-radius: 14px;
+    }
+
+    .sn-card-head {
+        padding: 0 2px 8px;
+    }
+
+    .sn-tag {
+        font-size: 10.5px;
+        padding: 4px 10px;
+    }
+
+    .sn-note {
+        padding: 20px 18px;
+    }
+
+    .sn-brand-pair {
+        gap: 24px;
+    }
+
+    .sn-brand-item {
+        flex-basis: 100%;
+        max-width: 340px;
+    }
+}
